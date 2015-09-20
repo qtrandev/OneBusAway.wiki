@@ -10,3 +10,15 @@
 6) Setting up a GTFS-Realtime feed.  
 7) Running the OneBusAway server with the GTFS-RT feed.  
 8) Connecting to the server using mobile apps. For example, the Android app.  
+
+#### 1. Setting up the server
+
+1) Create a new Amazon Web Services Windows instance.  
+2) Download and install Java 7.  
+3) Configure the AWS instance security rules to allow port 8080 to be opened.  
+
+#### 2. Downloading OneBusAway files
+
+1) Begin with the OneBusAway Quick Start Guide - http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html  
+2) Download the onebusaway-quickstart-assembly-webapp.war file (rename to onebusaway.war for convenience).  
+
