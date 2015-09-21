@@ -44,7 +44,10 @@ The second command above was needed for Miami-Dade Transit's zip file. The gener
 
 #### 5. Running the OneBusAway server with the bundle
 
-
+1) Run the OneBusAway server using the following command: 
+```
+java -Xmx1G -server -jar onebusaway.war -webapp mdtbundle
+```
 
 #### 6. Setting up a GTFS-Realtime feed
 
@@ -55,3 +58,8 @@ The second command above was needed for Miami-Dade Transit's zip file. The gener
 
 
 #### 8. Connecting to the server using mobile apps
+
+
+# Resources
+
+* Tampa Bay(HART)'s OneBusAway server - http://api.tampa.onebusaway.org
