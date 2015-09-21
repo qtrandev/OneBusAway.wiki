@@ -161,6 +161,9 @@ java -jar onebusaway.jar
 2) For Android the OneBusAway server can be configured in the Preferences:  
 ![OneBusAway Android app server configuration](https://github.com/qtrandev/OneBusAway/blob/master/images/android-custom-server.png)  
 
+3) With a working Trip Updates feed, the delay can be seen in the Android app. In this example, stop sequence 3 of route 123 has a delay of 5 minutes.  
+![OneBusAway Android app trip updates delay](https://github.com/qtrandev/OneBusAway/blob/master/images/android-gtfs-realtime.png)  
+
 # Resources
 
 * Tampa Bay(HART)'s OneBusAway server - http://api.tampa.onebusaway.org
