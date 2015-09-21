@@ -137,7 +137,11 @@ Note that the feed should contain a file in the GTFS-RT format, so usually http:
 
 #### 7. Running the OneBusAway server with the GTFS-RT feed
 
-
+1) On Windows, OneBusAway has an GUI for running it. Run the following command to open the GUI:
+```
+java -jar onebusaway.jar
+``` 
+![OneBusAway GUI](https://github.com/qtrandev/OneBusAway/blob/master/images/onebusaway-gui.png)
 
 #### 8. Connecting to the server using mobile apps
 
