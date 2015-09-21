@@ -63,3 +63,4 @@ java -Xmx1G -server -jar onebusaway.war -webapp mdtbundle
 # Resources
 
 * Tampa Bay(HART)'s OneBusAway server - http://api.tampa.onebusaway.org
+* Links to online GTFS-RT feeds - https://github.com/harrytruong/gtfs_realtime_json
