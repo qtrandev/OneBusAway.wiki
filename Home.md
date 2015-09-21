@@ -49,7 +49,7 @@ The second command above was needed for Miami-Dade Transit's zip file. The gener
 ```
 java -Xmx1G -server -jar onebusaway.war -webapp mdtbundle
 ```
-2) It should be running on port 8080. End any other application using port 8080 such as Apache. Access using a browser at localhost:8080 or directly at the public AWS address such as 52.27.86.238:8080.  
+2) It should be running on port 8080. End any other application using port 8080 such as Apache. Access using a browser at localhost:8080 or directly at the public AWS address such as http://52.11.122.22:8080.  
 3) Go to the map view. Zoom in to street level to see the buses. Also, the agency listed should be Miami Dade Transit.  
 ![Webapp map](https://github.com/qtrandev/OneBusAway/blob/master/images/webapp-map.png)
 
