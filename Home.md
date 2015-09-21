@@ -55,7 +55,48 @@ java -Xmx1G -server -jar onebusaway.war -webapp mdtbundle
 
 #### 6. Setting up a GTFS-Realtime (GTFS-RT) feed
 
-
+1) More information on GTFS-RT can be found at https://developers.google.com/transit/gtfs-realtime  
+2) Use an external server to host the GTFS-RT feeds.  
+For example, a Trip Updates feed at https://miami-transit-api-nitrous.herokuapp.com/bus.json is:
+```
+{
+  "header": {
+    "gtfs_realtime_version": "1.0"
+  },
+  "entity": [
+    {
+      "id": "1786_12301",
+      "trip_update": {
+        "trip": {
+          "trip_id": "3500454",
+          "route_id": "123"
+        },
+        "stop_time_update": {
+          "stop_sequence": 3,
+          "departure": {
+            "delay": 300
+          }
+        }
+      }
+    },
+    {
+      "id": "1036_06169",
+      "trip_update": {
+        "trip": {
+          "trip_id": "3528023",
+          "route_id": "150"
+        },
+        "stop_time_update": {
+          "stop_sequence": 3,
+          "departure": {
+            "delay": 300
+          }
+        }
+      }
+    }
+  ]
+}
+```
 
 #### 7. Running the OneBusAway server with the GTFS-RT feed
 
@@ -68,4 +109,5 @@ java -Xmx1G -server -jar onebusaway.war -webapp mdtbundle
 
 * Tampa Bay(HART)'s OneBusAway server - http://api.tampa.onebusaway.org
 * Links to online GTFS-RT feeds - https://github.com/harrytruong/gtfs_realtime_json
+* Example feeds: http://rtu.york.ca/gtfsrealtime/VehiclePositions and http://developer.mbta.com/lib/GTRTFS/Alerts/VehiclePositions.pb  
 * ProtoBuf Parser to convert gtfsrt files to text - http://realtime.mbta.com/Portal/Content/Download/GTFS-realtime_Parser.zip
