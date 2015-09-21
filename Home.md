@@ -97,6 +97,43 @@ For example, a Trip Updates feed at https://miami-transit-api-nitrous.herokuapp.
   ]
 }
 ```
+An example Vehicle Locations feed at http://miami-transit-api-gtfsrt.herokuapp.com/bus.json is:   
+```
+{
+  "header": {
+    "gtfs_realtime_version": "1.0"
+  },
+  "entity": [
+    {
+      "id": "1131_06342",
+      "vehicle": {
+        "trip": {
+          "trip_id": "3500452",
+          "route_id": "123"
+        },
+        "position": {
+          "latitude": 25.79459,
+          "longitude": -80.14376
+        }
+      }
+    },
+    {
+      "id": "1786_12301",
+      "vehicle": {
+        "trip": {
+          "trip_id": "3500454",
+          "route_id": "123"
+        },
+        "position": {
+          "latitude": 25.78047,
+          "longitude": -80.14098
+        }
+      }
+    }
+  ]
+}
+```
+Note that the feed should contain a file in the GTFS-RT format, so usually http://miami-transit-api-gtfsrt.herokuapp.com/bus.gtfsrt
 
 #### 7. Running the OneBusAway server with the GTFS-RT feed
 
