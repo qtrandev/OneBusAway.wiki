@@ -144,7 +144,15 @@ java -jar onebusaway.jar
 ![OneBusAway GUI](https://github.com/qtrandev/OneBusAway/blob/master/images/onebusaway-gui.png)  
 
 2) Specify the directory of the bundle.  
-![OneBusAway bundle directory](https://github.com/qtrandev/OneBusAway/blob/master/images/onebusaway-bundle.png) 
+![OneBusAway bundle directory](https://github.com/qtrandev/OneBusAway/blob/master/images/onebusaway-bundle.png)  
+
+3) Choose to "Run webapp only".  
+
+4) Specify the feeds to be used.  
+![OneBusAway feeds](https://github.com/qtrandev/OneBusAway/blob/master/images/onebusaway-feeds.png)  
+
+5) Finally, choose to run the OneBusAway instance. You should see the following output:  
+![OneBusAway running output](https://github.com/qtrandev/OneBusAway/blob/master/images/onebusaway-running.png)  
 
 #### 8. Connecting to the server using mobile apps
 
