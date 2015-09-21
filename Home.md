@@ -48,6 +48,7 @@ The second command above was needed for Miami-Dade Transit's zip file. The gener
 ```
 java -Xmx1G -server -jar onebusaway.war -webapp mdtbundle
 ```
+2) It should be running on port 8080. End any other application using port 8080 such as Apache. Access using a browser at localhost:8080 or directly at the public AWS address such as 52.27.86.238:8080.  
 
 #### 6. Setting up a GTFS-Realtime feed
 
