@@ -21,15 +21,26 @@
 
 1) Begin with the OneBusAway Quick Start Guide - http://developer.onebusaway.org/modules/onebusaway-application-modules/current/guides/quickstart-guide.html  
 2) Download the onebusaway-quickstart-assembly-webapp.war file (rename to onebusaway.war for convenience).  
+3) Place the file in its own folder such as c:\oba.  
 
 #### 3. Downloading Miami-Dade Transit GTFS file
 
 1) The GTFS file is a zip file containing all schedules, stops, and routes of the transit system. Download at http://www.miamidade.gov/transit/googletransit/current/google_transit.zip  
 2) Other agencies can be obtained at http://www.gtfs-data-exchange.com or https://code.google.com/p/googletransitdatafeed/wiki/PublicFeeds  
+3) Place the file in the same folder as onebusaway.jar such as c:\oba.  
 
 #### 4. Creating a bundle for OneBusAway
 
-
+1) Generate the bundle directory using the following command:
+```
+java -Xmx1G -server -jar onebusaway.war -build google_transit.zip mdtbundle
+```
+This will create a mdtbundle directory that is about 73MB.  
+2) If you do not have files that big (files with only a few KB), there might have been an error due to how some agencies don't align stops and route shapes correctly. You may need to use the following command: 
+```
+java -server -Xmx1G -jar onebusaway.war -build -P tripEntriesFactory.throwExceptionOnInvalidStopToShapeMappingException=false -P distanceAlongShapeLibrary.localMinimumThreshold=50 -P distanceAlongShapeLibrary.maxDistanceFromStopToShapePoint=1000 google_transit.zip mdtbundle2
+```
+The second command above was needed for Miami-Dade Transit's zip file. The generated directory should be about 73MB.
 
 #### 5. Running the OneBusAway server with the bundle
 
@@ -44,4 +55,3 @@
 
 
 #### 8. Connecting to the server using mobile apps
-
