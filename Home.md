@@ -158,10 +158,16 @@ java -jar onebusaway.jar
 
 1) OneBusAway has mobile apps for various platforms that can be used once the server is online.  
 
-2) For Android the OneBusAway server can be configured in the Preferences:  
+2) Using the webapp, create an admin account (the 1st account created is admin). Add the following API keys to the configuration:  
+Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=  
+iPhone: org.onebusaway.iphone  
+Windows Phone: v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20==  
+Windows 8: 693c0a55-9ef0-4302-8bc3-f9b2db93e124  
+
+3) For Android the OneBusAway server can be configured in the Preferences:  
 ![OneBusAway Android app server configuration](https://github.com/qtrandev/OneBusAway/blob/master/images/android-custom-server.png)  
 
-3) With a working Trip Updates feed, the delay can be seen in the Android app. In this example, stop sequence 3 of route 123 has a delay of 5 minutes.  
+4) With a working Trip Updates feed, the delay can be seen in the Android app. In this example, stop sequence 3 of route 123 has a delay of 5 minutes.  
 ![OneBusAway Android app trip updates delay](https://github.com/qtrandev/OneBusAway/blob/master/images/android-gtfs-realtime.png)  
 
 # Resources
