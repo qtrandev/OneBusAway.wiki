@@ -156,6 +156,10 @@ java -jar onebusaway.jar
 
 #### 8. Connecting to the server using mobile apps
 
+1) OneBusAway has mobile apps for various platforms that can be used once the server is online.  
+
+2) For Android the OneBusAway server can be configured in the Preferences:  
+![OneBusAway Android app server configuration](https://github.com/qtrandev/OneBusAway/blob/master/images/android-custom-server.png)  
 
 # Resources
 
