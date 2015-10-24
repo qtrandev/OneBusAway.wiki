@@ -158,7 +158,7 @@ java -jar onebusaway.jar
 
 1) OneBusAway has mobile apps for various platforms that can be used once the server is online.  
 
-2) Using the webapp, create an admin account (the 1st account created is admin). Add the following API keys to the configuration:  
+2) Using the webapp, create an admin account (the 1st account created is admin/password). Add the following API keys to the configuration:  
 Android: v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=  
 iPhone: org.onebusaway.iphone  
 Windows Phone: v1_C5+aiesgg8DxpmG1yS2F/pj2zHk=c3BoZW5yeUBnbWFpbC5jb20==  
