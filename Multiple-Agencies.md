@@ -5,8 +5,8 @@
 1) Set up the OneBusAway environment with onebusaway.war and the the GTFS files.  
 2) Create the bundle.xml file.  
 3) Generate the combined bundle file.  
-4) Run the onebusaway.jar web app.
-5) Add the mobile app API keys.
+4) Run the onebusaway.jar web app.  
+5) Add the mobile app API keys.  
 
 #### 1. Setting up the OneBusAway environment
 
