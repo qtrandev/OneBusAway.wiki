@@ -93,8 +93,15 @@ java -server -Xmx1G -jar onebusaway.war -build -P tripEntriesFactory.throwExcept
 java -Xmx1G -server -jar onebusaway.war
 ```
 2) Note that the -server option allows more memory to be allocated.  
-3) Specify the bundle directory when prompted. Ex: "C:\oba\combinedbundle"
+3) Specify the bundle directory when prompted. Ex: "C:\oba\combinedbundle"  
+4) When the web app runs, access it at the server's IP address. Ex: "http://52.11.122.22:8080"  
 
 ### 5. Add the mobile app API keys
 
-1) 
+1) Using the web interface, login using the admin account (admin/password). Ex: "http://52.11.122.22:8080/login.action"  
+2) Add the following API keys for Android and iOS with interval of 0:  
+* v1_BktoDJ2gJlu6nLM6LsT9H8IUbWc=cGF1bGN3YXR0c0BnbWFpbC5jb20=
+* org.onebusaway.iphone
+
+3) Use the mobile app and set the "OneBusAway API Server" to the IP address and port. Ex: "52.11.122.22:8080"   
+4) Zoom in to street level to see the bus stops.  
