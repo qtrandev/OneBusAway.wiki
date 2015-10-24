@@ -10,7 +10,7 @@
 
 #### 1. Setting up the OneBusAway environment
 
-1) Follow the instructions at [Home](../Home) through step "3. Downloading Miami-Dade Transit GTFS file".  
+1) Follow the instructions at [Home](./Home) through step "3. Downloading Miami-Dade Transit GTFS file".  
 2) Download any other GTFS zip file such as miami.zip and broward.zip.  
 3) Go to http://developer.onebusaway.org/modules/onebusaway-application-modules/1.1.11/guides/transit-data-bundle-guide.html for a reference of the instructions.  
 
