@@ -12,9 +12,9 @@
 2) Download any other GTFS zip file such as miami.zip and broward.zip.  
 3) Go to http://developer.onebusaway.org/modules/onebusaway-application-modules/1.1.11/guides/transit-data-bundle-guide.html for a reference of the instructions.  
 
-#### 2. Generate the combined bundle file
+#### 2. Create the bundle.xml file
 
-1) The bundle.xml file
+1) Create a bundle.xml file in the same directory as onebusaway.war with the following contents  
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
