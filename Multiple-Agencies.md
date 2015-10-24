@@ -59,7 +59,7 @@
  
 </beans>
 ```
-For each agency's GTFS zip file, create a <bean></bean> section. Note the file "miami.zip" is specified.    
+For each agency's GTFS zip file, create a "bean" section. Note the file "miami.zip" is specified.    
 ```xml
     <bean id="gtfsA" class="org.onebusaway.transit_data_federation.bundle.model.GtfsBundle">
         <property name="path" value="miami.zip" />
@@ -72,7 +72,7 @@ For each agency's GTFS zip file, create a <bean></bean> section. Note the file "
         </property>
     </bean>
 ```
-Remember to reference each bean in the <list></list> section
+Remember to reference each bean in the "list" section
 ```xml
                 <ref bean="gtfsA" />
                 <ref bean="gtfsB" />
