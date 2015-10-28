@@ -7,7 +7,7 @@
 | Aventura | [Website](http://www.cityofaventura.com/index.aspx?page=121) | [Route map PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=351)<br>[Schedule PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=352) |  |  |
 | Coral Gables |  |  |  |  |
 | Cutler Bay |  |  |  |  |
-| Doral |  |  |  |  |
+| Doral | [Website](http://www.cityofdoral.com/index.php?option=com_content&view=article&id=149&Itemid=339) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=582EB861-9C13-4C89-B491-15F0AFBF9F47) |  |  |
 | Hialeah |  |  |  |  |
 | City of Miami | [Website](http://www.miamigov.com/trolley) | [Online Tracking Map](http://miami.etaspot.net) |  |  |
 | Miami Gardens |  |  |  |  |
