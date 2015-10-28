@@ -3,7 +3,7 @@
 | Miami-Dade Transit | [Website](http://www.miamidade.gov/transit) | [Bus Tracker](http://www.miamidade.gov/transit/bustracker.asp?RouteID=123&Dir=Clockwise&StopID=746&Sequence=1)<br>[API Docs](http://www.miamidade.gov/transit/WebServices/Transit_XML_Data_Feeds.pdf) | [Yes](http://www.miamidade.gov/transit/googletransit/current/google_transit.zip) |   |
 | Broward County Transit | [Website](http://www.broward.org/bct) | [Maybe](http://myride.broward.org)<br>[Schedules](http://www.broward.org/BCT/Schedules/Pages/default.aspx)<br>[System map PDF](http://www.broward.org/BCT/Documents/SystemMap.pdf) | [Yes](http://www.broward.org/bct/google/latest/google_transit.zip) |   |
 | Palm Tran | [Website](http://www.pbcgov.com/palmtran) | [iGO](http://www.pbcgov.com/igo) | Yes (No access) |   |
-| Tri-Rail | [Website](http://www.tri-rail.com) |  | Yes (No access) |  |
+| Tri-Rail | [Website](http://www.tri-rail.com) |  | [Yes](http://www.gtfs-data-exchange.com/agency/tri-rail/latest.zip) (2009) |  |
 | Aventura | [Website](http://www.cityofaventura.com/index.aspx?page=121) | [Route map PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=351)<br>[Schedule PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=352) |  |  |
 | Coral Gables |  |  |  |  |
 | Cutler Bay |  |  |  |  |
