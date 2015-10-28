@@ -4,7 +4,7 @@
 | Broward County Transit | http://www.broward.org/bct | [Maybe](http://myride.broward.org) | [Yes](http://www.broward.org/bct/google/latest/google_transit.zip) |   |
 | Palm Tran | http://www.pbcgov.com/palmtran | [iGO](http://www.pbcgov.com/igo) | Yes (No access) |   |
 | Tri-Rail | http://www.tri-rail.com |  | Yes (No access) |  |
-| Aventura |  |  |  |  |
+| Aventura | [Website](http://www.cityofaventura.com/index.aspx?page=121) | [Route map PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=351)<br>[Schedule PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=352) |  |  |
 | Coral Gables |  |  |  |  |
 | Cutler Bay |  |  |  |  |
 | Doral |  |  |  |  |
