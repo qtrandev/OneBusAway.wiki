@@ -9,11 +9,11 @@
 | Cutler Bay |  |  |  |  |
 | Doral |  |  |  |  |
 | Hialeah |  |  |  |  |
-| City of Miami |  |  |  |  |
+| City of Miami | [Website](http://www.miamigov.com/trolley) | [Online Tracking Map](http://miami.etaspot.net) |  |  |
 | Miami Gardens |  |  |  |  |
 | Miami Beach |  |  |  |  |
 | Miami Lakes |  |  |  |  |
 | West Miami |  |  |  |  |
 | Fort Lauderdale |  |  |  |  |
-| Hollywood |  |  |  |  |
+| Hollywood | [website](http://www.visithollywoodfl.org/trolley.aspx) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
 |  |  |  |  |  |
