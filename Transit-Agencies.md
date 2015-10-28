@@ -7,17 +7,13 @@
 | Aventura |  |  |  |  |
 | Coral Gables |  |  |  |  |
 | Cutler Bay |  |  |  |  |
+| Doral |  |  |  |  |
 | Hialeah |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| City of Miami |  |  |  |  |
+| Miami Gardens |  |  |  |  |
+| Miami Beach |  |  |  |  |
+| Miami Lakes |  |  |  |  |
+| West Miami |  |  |  |  |
+| Fort Lauderdale |  |  |  |  |
+| Hollywood |  |  |  |  |
 |  |  |  |  |  |
