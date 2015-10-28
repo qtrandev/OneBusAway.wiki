@@ -11,7 +11,7 @@
 | Hialeah |  |  |  |  |
 | City of Miami | [Website](http://www.miamigov.com/trolley) | [Online Tracking Map](http://miami.etaspot.net) |  |  |
 | Miami Gardens |  |  |  |  |
-| Miami Beach |  |  |  |  |
+| Miami Beach | [Website](http://www.miamibeachfl.gov/Transportation/Default.aspx?id=80881) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=825894C5-2B5F-402D-A055-88F2297AF99A) |  |  |
 | Miami Lakes |  |  |  |  |
 | West Miami |  |  |  |  |
 | Fort Lauderdale |  |  |  |  |
