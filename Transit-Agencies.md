@@ -14,7 +14,7 @@
 | Miami Beach | [Website](http://www.miamibeachfl.gov/Transportation/Default.aspx?id=80881) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=825894C5-2B5F-402D-A055-88F2297AF99A) |  |  |
 | Miami Lakes | [Website](http://miamilakes-fl.gov/index.php?option=com_content&view=article&id=65&Itemid=255) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=DB13899C-1B19-4577-9CA2-D4DDD773384D) |  |  |
 | West Miami |  |  |  |  |
-| Fort Lauderdale |  |  |  |  |
+| Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com/) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) |  |  |
 | Hollywood | [Website](http://www.visithollywoodfl.org/trolley.aspx) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
 |  |  |  |  |  |
 
