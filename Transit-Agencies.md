@@ -7,14 +7,14 @@
 | Aventura | [Website](http://www.cityofaventura.com/index.aspx?page=121) | [Route map PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=351)<br>[Schedule PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=352) |  |  |
 | Coral Gables |  |  |  |  |
 | Cutler Bay |  |  |  |  |
-| Doral | [Website](http://www.cityofdoral.com/index.php?option=com_content&view=article&id=149&Itemid=339) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=582EB861-9C13-4C89-B491-15F0AFBF9F47) |  |  |
+| Doral | [Website](http://www.cityofdoral.com/index.php?option=com_content&view=article&id=149&Itemid=339) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=582EB861-9C13-4C89-B491-15F0AFBF9F47) | [Unofficial GTFS files](../tree/master/GTFS/Doral) |  |
 | Hialeah |  |  |  |  |
 | City of Miami | [Website](http://www.miamigov.com/trolley) | [Online Tracking Map](http://miami.etaspot.net) | [Unofficial GTFS files](../tree/master/GTFS/Miami) |  |
 | Miami Gardens |  |  |  |  |
-| Miami Beach | [Website](http://www.miamibeachfl.gov/Transportation/Default.aspx?id=80881) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=825894C5-2B5F-402D-A055-88F2297AF99A) |  |  |
+| Miami Beach | [Website](http://www.miamibeachfl.gov/Transportation/Default.aspx?id=80881) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=825894C5-2B5F-402D-A055-88F2297AF99A) | [Unofficial GTFS files](../tree/master/GTFS/MiamiBeach) |  |
 | Miami Lakes | [Website](http://miamilakes-fl.gov/index.php?option=com_content&view=article&id=65&Itemid=255) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=DB13899C-1B19-4577-9CA2-D4DDD773384D) |  |  |
 | West Miami |  |  |  |  |
-| Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com/) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) |  |  |
+| Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com/) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
 | Hollywood | [Website](http://www.visithollywoodfl.org/trolley.aspx) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
 | Broward BCycle | [Website](https://broward.bcycle.com) | [Online Bike Map](https://broward.bcycle.com) |  |  |
