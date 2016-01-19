@@ -18,6 +18,7 @@
 | Hollywood | [Website](http://www.visithollywoodfl.org/trolley.aspx) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
 | Broward BCycle | [Website](https://broward.bcycle.com) | [Online Bike Map](https://broward.bcycle.com) |  |  |
+| SkyBike West Palm Beach | [Website](https://skybikewpb.com) | [Online Bike Map](https://skybikewpb.com/stations) |  |  |
 |  |  |  |  |  |
 
 ### Please improve by making edits!
