@@ -16,6 +16,8 @@
 | West Miami |  |  |  |  |
 | Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com/) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) |  |  |
 | Hollywood | [Website](http://www.visithollywoodfl.org/trolley.aspx) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
+| Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
+|  |  |  |  |  |
 |  |  |  |  |  |
 
 ### Please improve by making edits!
