@@ -19,6 +19,8 @@
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
 | Broward BCycle | [Website](https://broward.bcycle.com) | [Online Bike Map](https://broward.bcycle.com) |  |  |
 | SkyBike West Palm Beach | [Website](https://skybikewpb.com) | [Online Bike Map](https://skybikewpb.com/stations) |  |  |
+| Car2go Miami | [Website](http://miami.car2go.com) | [Online Car Map](https://www.car2go.com/en/miami) |  |  |
+| ZipCar Miami | [Website](http://www.zipcar.com/miami) | [Online Car Map](http://www.zipcar.com/miami/find-cars) |  |  |
 |  |  |  |  |  |
 
 ### Please improve by making edits!
