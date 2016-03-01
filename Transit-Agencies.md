@@ -13,6 +13,7 @@
 | Miami Gardens |  |  |  |  |
 | Miami Beach | [Website](http://www.miamibeachfl.gov/Transportation/Default.aspx?id=80881) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=825894C5-2B5F-402D-A055-88F2297AF99A) | [Unofficial GTFS files](../tree/master/GTFS/MiamiBeach) |  |
 | Miami Lakes | [Website](http://miamilakes-fl.gov/index.php?option=com_content&view=article&id=65&Itemid=255) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=DB13899C-1B19-4577-9CA2-D4DDD773384D) |  |  |
+| Miami Shores | [Website](http://www.miamishoresvillage.com/miami-shores-village/shores-shuttle-information.html) |  |  |  |
 | Sweetwater | [Website](http://www.cityofsweetwater.fl.gov/transit.html) |  | [Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
 | West Miami |  |  |  |  |
 | Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com/) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
@@ -20,7 +21,7 @@
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
 | Broward BCycle | [Website](https://broward.bcycle.com) | [Online Bike Map](https://broward.bcycle.com) |  |  |
 | SkyBike West Palm Beach | [Website](https://skybikewpb.com) | [Online Bike Map](https://skybikewpb.com/stations) |  |  |
-| Car2go Miami | [Website](http://miami.car2go.com) | [Online Car Map](https://www.car2go.com/en/miami) |  |  |
+| Car2go Miami (defunct) | [Website](http://miami.car2go.com) | [Online Car Map](https://www.car2go.com/en/miami) |  |  |
 | Zipcar Miami | [Website](http://www.zipcar.com/miami) | [Online Car Map](http://www.zipcar.com/miami/find-cars) |  |  |
 |  |  |  |  |  |
 
