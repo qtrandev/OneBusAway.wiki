@@ -17,7 +17,7 @@
 | Miami Shores | [Website](http://www.miamishoresvillage.com/miami-shores-village/shores-shuttle-information.html) |  |  |  |
 | North Miami | [Website](http://www.northmiamifl.gov/docs/NomiScheduleMap2016Temp.pdf) |  | [Unofficial GTFS files](https://github.com/bofill/OneBusAway/tree/master/GTFS/NorthMiami) |  |
 | Opa-Locka | [Website](http://www.opalockafl.gov/index.aspx?NID=239) |  | [Unofficial GTFS files](https://github.com/qtrandev/OneBusAway/tree/master/GTFS/OpaLoka) |  |
-| Sweetwater | [Website](http://www.cityofsweetwater.fl.gov/transit.html) |  | [Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
+| Sweetwater | [Website](http://www.cityofsweetwater.fl.gov/transit.html) | [Semi-official Online Tracking Map](codefor.miami/SweetwaterTrolley) | [Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
 | West Miami |  |  |  |  |
 | Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com/) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
 | Hollywood | [Website](http://www.visithollywoodfl.org/trolley.aspx) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
