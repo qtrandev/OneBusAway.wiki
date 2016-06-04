@@ -5,6 +5,7 @@
 | Palm Tran | [Website](http://www.pbcgov.com/palmtran) | [iGO](http://www.pbcgov.com/igo) | Yes (No access) |   |
 | Tri-Rail | [Website](http://www.tri-rail.com) | [Tri-Rail Tracker](http://trirailpublic.etaspot.net) | [Yes](http://www.tri-rail.com/GTDF/Current/google_transit.zip) | None seen |
 | Aventura | [Website](http://www.cityofaventura.com/index.aspx?page=121) | [Route map PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=351)<br>[Schedule PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=352) |  |  |
+| Bal Harbour | [Website](http://www.balharbourgov.com/how-do-i/access-the-bal-harbour-express-bus) |  | [Unofficial GTFS files](https://github.com/bofill/OneBusAway/tree/master/GTFS/BalHarbour) |  |
 | Coral Gables |  |  |  |  |
 | Cutler Bay |  |  |  |  |
 | Doral | [Website](http://www.cityofdoral.com/index.php?option=com_content&view=article&id=149&Itemid=339) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=582EB861-9C13-4C89-B491-15F0AFBF9F47) | [Unofficial GTFS files](../tree/master/GTFS/Doral) |  |
