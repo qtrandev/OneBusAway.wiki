@@ -12,7 +12,7 @@
 | Hialeah | [Website](http://www.hialeahfl.gov/index.php?option=com_content&view=article&id=141&Itemid=409&lang=en) |  | [Unofficial GTFS files](https://github.com/qtrandev/OneBusAway/tree/master/GTFS/Hialeah) |  |
 | City of Miami | [Website](http://www.miamigov.com/trolley) | [Online Tracking Map](http://miami.etaspot.net) | [Official Miami-Dade County GTFS](https://transitfeeds.com/p/miami-dade-county-transit/48/latest/route/16886)<br>[Unofficial GTFS files](../tree/master/GTFS/Miami) |  |
 | Miami Gardens |  |  |  |  |
-| Miami Beach | [Website](http://www.miamibeachfl.gov/Transportation/Default.aspx?id=80881) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=825894C5-2B5F-402D-A055-88F2297AF99A) | [Unofficial GTFS files](../tree/master/GTFS/MiamiBeach) |  |
+| Miami Beach | [Website](http://www.miamibeachfl.gov/Transportation/Default.aspx?id=80881) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=825894C5-2B5F-402D-A055-88F2297AF99A) | [Official Miami-Dade County GTFS](https://transitfeeds.com/p/miami-dade-county-transit/48/latest/route/38836)<br>[Unofficial GTFS files](../tree/master/GTFS/MiamiBeach) |  |
 | Miami Lakes | [Website](http://miamilakes-fl.gov/index.php?option=com_content&view=article&id=65&Itemid=255) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=DB13899C-1B19-4577-9CA2-D4DDD773384D) |  |  |
 | Miami Shores | [Website](http://www.miamishoresvillage.com/miami-shores-village/shores-shuttle-information.html) |  |  |  |
 | North Miami | [Website](http://www.northmiamifl.gov/docs/NomiScheduleMap2016Temp.pdf) |  | [Unofficial GTFS files](https://github.com/bofill/OneBusAway/tree/master/GTFS/NorthMiami) |  |
