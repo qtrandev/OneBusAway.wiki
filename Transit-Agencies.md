@@ -4,7 +4,7 @@
 | Broward County Transit | [Website](http://www.broward.org/bct) | [Maybe ("Summer 2016")](http://myride.broward.org)<br>[Schedules](http://www.broward.org/BCT/Schedules/Pages/default.aspx)<br>[System map PDF](http://www.broward.org/BCT/Documents/SystemMap.pdf) | [Yes](http://www.broward.org/bct/google/latest/google_transit.zip) <br>[(TransitFeeds)](http://transitfeeds.com/p/broward-county-transit/49/latest) | Summer 2016 (delayed again) |
 | Palm Tran | [Website](http://www.pbcgov.com/palmtran) | [iGO](http://www.pbcgov.com/igo) | [Yes](http://www.palmtran.org/feed/google_transit.zip) <br>[(TransitFeeds)](https://transitfeeds.com/p/palm-tran/616/latest) |   |
 | Tri-Rail | [Website](http://www.tri-rail.com) | [Tri-Rail Tracker](http://trirailpublic.etaspot.net) | [Yes](http://www.tri-rail.com/GTDF/Current/google_transit.zip) | None seen |
-| Aventura | [Website](http://www.cityofaventura.com/index.aspx?page=121) | [Route map PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=351)<br>[Schedule PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=352) |  |  |
+| Aventura | [Website](http://www.cityofaventura.com/index.aspx?page=121) | [Online Tracking Map](http://publictransportation.tsomobile.com/aventura.htm)<br>[Route map PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=351)<br>[Schedule PDF](http://www.cityofaventura.com/modules/showdocument.aspx?documentid=352) |  |  |
 | Bal Harbour | [Website](http://www.balharbourgov.com/how-do-i/access-the-bal-harbour-express-bus) |  | [Unofficial GTFS files](https://github.com/bofill/OneBusAway/tree/master/GTFS/BalHarbour) |  |
 | Coral Gables | [Website](http://www.coralgables.com/index.aspx?page=325) |  |  |  |
 | Cutler Bay |  |  |  |  |
