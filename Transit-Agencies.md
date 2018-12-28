@@ -25,6 +25,7 @@
 | Coconut Creek | [Website](https://www.coconutcreek.net/pw/freebus) | App available |  |  |
 | Coral Springs | [Website](https://www.coralsprings.org/living/transportation/community-bus) |  |  |  |
 | Dania Beach | [Website](https://daniabeachfl.gov/2213/Community-Bus-Service) |  |  |  |
+| Davie | [Website](https://www.davie-fl.gov/567/Public-Transportation) |  |  |  |
 | Lauderdale Lakes | [Website](https://www.lauderdalelakes.org/231/Community-Bus) |  |  |  |
 | Lauderhill | [Website](https://www.lauderhill-fl.gov/community-services/community-shuttle) |  |  |  |
 | Pembroke Pines | [Website](https://www.ppines.com/218/Community-Bus-Service) |  |  |  |
