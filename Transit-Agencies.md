@@ -19,6 +19,7 @@
 | Opa-Locka | [Website](http://www.opalockafl.gov/index.aspx?NID=239) |  | [Unofficial GTFS files](https://github.com/qtrandev/OneBusAway/tree/master/GTFS/OpaLoka) |  |
 | Sweetwater | [Website](http://www.cityofsweetwater.fl.gov/transit.html) | [Semi-official Online Tracking Map (Inactive)](http://codefor.miami/SweetwaterTrolley) | [Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
 | West Miami | [Website](http://cityofwestmiamifl.com/index.asp?SEC=C9863CB6-1E5C-4866-8827-ED8E82058ABC&Type=B_BASIC)  |  |  |  |
+| Broward County Transit Community Shuttles | [Website](http://www.broward.org/BCT/Pages/CommunityShuttles.aspx) |  | Maps for all Broward cities |  |
 | Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
 | Hallandale Beach | [Website](https://hallandalebeachfl.gov/357/Community-Mini-Bus-Service) | [Online Tracking Map](https://publictransportation.tsomobile.com/hallandale.htm) |  |  |
 | Hollywood | [Website](https://www.floridashollywood.org/hollywood-trolley) | [Online Tracking Map](https://publictransportation.tsomobile.com/hollywood.htm) |  |  |
