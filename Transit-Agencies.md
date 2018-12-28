@@ -23,7 +23,7 @@
 | Hallandale Beach | [Website](https://hallandalebeachfl.gov/357/Community-Mini-Bus-Service) | [Online Tracking Map](https://publictransportation.tsomobile.com/hallandale.htm) |  |  |
 | Hollywood | [Website](https://www.floridashollywood.org/hollywood-trolley) | [Online Tracking Map](https://publictransportation.tsomobile.com/hollywood.htm) |  |  |
 | Coconut Creek | [Website](https://www.coconutcreek.net/pw/freebus) | App available |  |  |
-| Coral Springs | [Website](https://www.coralsprings.org/living/transportation/community-bus) |  |  |  |
+| Coral Springs | [Website](https://www.coralsprings.org/living/transportation/community-bus) | [Brochure PDF map](http://www.broward.org/BCT/Documents/Services/coralsprings.pdf) |  |  |
 | Dania Beach | [Website](https://daniabeachfl.gov/2213/Community-Bus-Service) |  |  |  |
 | Davie | [Website](https://www.davie-fl.gov/567/Public-Transportation) |  |  |  |
 | Deerfield Beach | [Website](https://www.deerfield-beach.com/1513/Transportation-Services) | [Brochure PDF map](http://www.broward.org/BCT/Documents/Services/deerfieldbeach.pdf) |  |  |
