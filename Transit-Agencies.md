@@ -20,10 +20,11 @@
 | Sweetwater | [Website](http://www.cityofsweetwater.fl.gov/transit.html) | [Semi-official Online Tracking Map (Inactive)](http://codefor.miami/SweetwaterTrolley) | [Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
 | West Miami | [Website](http://cityofwestmiamifl.com/index.asp?SEC=C9863CB6-1E5C-4866-8827-ED8E82058ABC&Type=B_BASIC)  |  |  |  |
 | Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
-| Hollywood | [Website](https://www.floridashollywood.org/hollywood-trolley) | [Online Tracking Map](https://publictransportation.tsomobile.com/hollywood.htm) |  |  |
 | Hallandale Beach | [Website](https://hallandalebeachfl.gov/357/Community-Mini-Bus-Service) | [Online Tracking Map](https://publictransportation.tsomobile.com/hallandale.htm) |  |  |
-| Coconut Creek | [Website](https://www.coconutcreek.net/pw/freebus) |  |  |  |
+| Hollywood | [Website](https://www.floridashollywood.org/hollywood-trolley) | [Online Tracking Map](https://publictransportation.tsomobile.com/hollywood.htm) |  |  |
+| Coconut Creek | [Website](https://www.coconutcreek.net/pw/freebus) | App available |  |  |
 | Coral Springs | [Website](https://www.coralsprings.org/living/transportation/community-bus) |  |  |  |
+| Dania Beach | [Website](https://daniabeachfl.gov/2213/Community-Bus-Service) |  |  |  |
 | Lauderdale Lakes | [Website](https://www.lauderdalelakes.org/231/Community-Bus) |  |  |  |
 | Lauderhill | [Website](https://www.lauderhill-fl.gov/community-services/community-shuttle) |  |  |  |
 | Pembroke Pines | [Website](https://www.ppines.com/218/Community-Bus-Service) |  |  |  |
