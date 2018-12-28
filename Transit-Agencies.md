@@ -19,8 +19,8 @@
 | Opa-Locka | [Website](http://www.opalockafl.gov/index.aspx?NID=239) |  | [Unofficial GTFS files](https://github.com/qtrandev/OneBusAway/tree/master/GTFS/OpaLoka) |  |
 | Sweetwater | [Website](http://www.cityofsweetwater.fl.gov/transit.html) | [Semi-official Online Tracking Map (Inactive)](http://codefor.miami/SweetwaterTrolley) | [Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
 | West Miami | [Website](http://cityofwestmiamifl.com/index.asp?SEC=C9863CB6-1E5C-4866-8827-ED8E82058ABC&Type=B_BASIC)  |  |  |  |
-| Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com/) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
-| Hollywood | [Website](http://www.visithollywoodfl.org/trolley.aspx) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
+| Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
+| Hollywood | [Website](https://www.floridashollywood.org/hollywood-trolley) | [Online Tracking Map](http://app.tsomobile.com/publictransportation/driverroute.htm?tkn=C6B3CFCC-C1B2-47B4-9FD3-EEFB2A46E3C6) |  |  |
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
 | Broward BCycle | [Website](https://broward.bcycle.com) | [Online Bike Map](https://broward.bcycle.com) |  |  |
 | SkyBike West Palm Beach | [Website](https://skybikewpb.com) | [Online Bike Map](https://skybikewpb.com/stations) |  |  |
