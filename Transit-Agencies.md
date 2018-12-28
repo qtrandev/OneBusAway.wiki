@@ -24,8 +24,9 @@
 | Hallandale Beach | [Website](https://hallandalebeachfl.gov/357/Community-Mini-Bus-Service) | [Online Tracking Map](https://publictransportation.tsomobile.com/hallandale.htm) |  |  |
 | Coconut Creek | [Website](https://www.coconutcreek.net/pw/freebus) |  |  |  |
 | Coral Springs | [Website](https://www.coralsprings.org/living/transportation/community-bus) |  |  |  |
-| Pembroke Pines | [Website](https://www.ppines.com/218/Community-Bus-Service) |  |  |  |
+| Lauderdale Lakes | [Website](https://www.lauderdalelakes.org/231/Community-Bus) |  |  |  |
 | Lauderhill | [Website](https://www.lauderhill-fl.gov/community-services/community-shuttle) |  |  |  |
+| Pembroke Pines | [Website](https://www.ppines.com/218/Community-Bus-Service) |  |  |  |
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
 | Broward BCycle | [Website](https://broward.bcycle.com) | [Online Bike Map](https://broward.bcycle.com) |  |  |
 | SkyBike West Palm Beach | [Website](https://skybikewpb.com) | [Online Bike Map](https://skybikewpb.com/stations) |  |  |
