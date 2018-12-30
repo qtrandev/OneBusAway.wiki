@@ -30,6 +30,7 @@
 | Deerfield Beach | [Website](https://www.deerfield-beach.com/1513/Transportation-Services) | [Brochure PDF map](http://www.broward.org/BCT/Documents/Services/deerfieldbeach.pdf) |  |  |
 | Lauderdale Lakes | [Website](https://www.lauderdalelakes.org/231/Community-Bus) |  |  |  |
 | Lauderhill | [Website](https://www.lauderhill-fl.gov/community-services/community-shuttle) |  |  |  |
+| Margate | [Website](https://www.margatefl.com/316/Community-Bus-Service) |  |  |  |
 | Pembroke Pines | [Website](https://www.ppines.com/218/Community-Bus-Service) |  |  |  |
 | Sunrise | [Website](https://www.sunrisefl.gov/index.aspx?page=302) |  |  |  |
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
