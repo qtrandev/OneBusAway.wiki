@@ -32,6 +32,7 @@
 | Lauderhill | [Website](https://www.lauderhill-fl.gov/community-services/community-shuttle) |  |  |  |
 | Margate | [Website](https://www.margatefl.com/316/Community-Bus-Service) |  |  |  |
 | Pembroke Pines | [Website](https://www.ppines.com/218/Community-Bus-Service) |  |  |  |
+| Pompano Beach | [Website](http://pompanobeachfl.gov/pages/community_shuttle) |  |  |  |
 | Sunrise | [Website](https://www.sunrisefl.gov/index.aspx?page=302) |  |  |  |
 | Citi Bike Miami | [Website](http://citibikemiami.com) | [Online Bike Map](http://citibikemiami.com/station-map)<br>[XML Data](http://citibikemiami.com/downtown-miami-locations.xml) |  |  |
 | Broward BCycle | [Website](https://broward.bcycle.com) | [Online Bike Map](https://broward.bcycle.com) |  |  |
