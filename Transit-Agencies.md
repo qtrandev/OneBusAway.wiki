@@ -17,7 +17,7 @@
 | Miami Shores | [Website](http://www.miamishoresvillage.com/miami-shores-village/shores-shuttle-information.html) |  |  |  |
 | North Miami | [Website](http://www.northmiamifl.gov/docs/NomiScheduleMap2016Temp.pdf) |  | [Unofficial GTFS files](https://github.com/bofill/OneBusAway/tree/master/GTFS/NorthMiami) |  |
 | Opa-Locka | [Website](http://www.opalockafl.gov/index.aspx?NID=239) |  | [Unofficial GTFS files](https://github.com/qtrandev/OneBusAway/tree/master/GTFS/OpaLoka) |  |
-| Sweetwater | [Website](https://cityofsweetwater.fl.gov/transit-schedule/) | [Semi-official Online Tracking Map (Inactive)](http://codeforsouth.github.io/SweetwaterTrolley/) | [Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
+| Sweetwater | [Website](https://cityofsweetwater.fl.gov/transit-schedule/) | [Semi-official Online Tracking Map (Inactive)](http://codeforsouth.github.io/SweetwaterTrolley/) | [Unofficial route map](https://qtrandev.carto.com/viz/59d2e44c-dd0b-11e5-b1be-0e674067d321/map)<br>[Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
 | West Miami | [Website](http://cityofwestmiamifl.com/index.asp?SEC=C9863CB6-1E5C-4866-8827-ED8E82058ABC&Type=B_BASIC)  |  |  |  |
 | Broward County Transit Community Shuttles | [Website](http://www.broward.org/BCT/Pages/CommunityShuttles.aspx) | Maps for all Broward cities |  |  |
 | Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
