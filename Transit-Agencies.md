@@ -20,7 +20,7 @@
 | Sweetwater | [Website](https://cityofsweetwater.fl.gov/transit-schedule/) | [Semi-official Online Tracking Map (Inactive)](http://codeforsouth.github.io/SweetwaterTrolley/) | [Unofficial route map](https://qtrandev.carto.com/viz/59d2e44c-dd0b-11e5-b1be-0e674067d321/map)<br>[Unofficial GTFS files](https://github.com/qtrandev/SweetwaterTrolley/tree/master/GTFS) |  |
 | West Miami | [Website](http://cityofwestmiamifl.com/index.asp?SEC=C9863CB6-1E5C-4866-8827-ED8E82058ABC&Type=B_BASIC)  |  |  |  |
 | Broward County Transit Community Shuttles | [Website](http://www.broward.org/BCT/Pages/CommunityShuttles.aspx) | Maps for all Broward cities |  |  |
-| Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
+| Fort Lauderdale | [Sun Trolley Website](http://www.suntrolley.com) | [Online Tracking Map](http://www.suntrolley.com/desktop-tracker/) | [Unofficial route map](https://qtrandev.carto.com/viz/b07b81e4-7551-11e6-8729-0e05a8b3e3d7/map)<br>[Unofficial GTFS files](https://github.com/qtrandev/suntrolleygtfs) |  |
 | Hallandale Beach | [Website](https://hallandalebeachfl.gov/357/Community-Mini-Bus-Service) | [Online Tracking Map](https://publictransportation.tsomobile.com/hallandale.htm) |  |  |
 | Hollywood | [Website](https://www.floridashollywood.org/hollywood-trolley) | [Online Tracking Map](https://publictransportation.tsomobile.com/hollywood.htm) |  |  |
 | Coconut Creek | [Website](https://www.coconutcreek.net/pw/freebus) | App available |  |  |
